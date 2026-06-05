@@ -89,3 +89,11 @@ If a letter is not present in the word, it is highlighted in Red.
 ## Repository Description
 
 Two-player terminal-based Wordle game in C with variable word length and color-coded feedback.
+
+---
+
+## Author
+
+Prathamesh Gawas
+
+---
